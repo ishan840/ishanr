@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ISHAN ROY | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050505;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+:root{
+    --primary:#00e5ff;
+    --card:#101010;
+    --gray:#a0a0a0;
+}
+
+a{color:inherit;text-decoration:none;transition:.3s}
+ul{list-style:none}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    background:rgba(5,5,5,.9);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid #222;
+    z-index:1000;
+}
+
+.logo{font-size:24px;font-weight:bold}
+.logo span{color:var(--primary)}
+
+.nav-links{display:flex;gap:30px}
+.nav-links a:hover{color:var(--primary)}
+
+section{
+    padding:110px 8%;
+    min-height:100vh;
+}
+
+.section-title{
+    font-size:32px;
+    margin-bottom:40px;
+    border-left:4px solid var(--primary);
+    padding-left:15px;
+}
+
+/* HOME */
+#home{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+}
+
+.neon{
+    color:var(--primary);
+    text-shadow:0 0 5px var(--primary),0 0 20px #00ffff;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 28px;
+    background:var(--primary);
+    color:#000;
+    font-weight:bold;
+    border-radius:6px;
+}
+
+.btn:hover{
+    background:#fff;
+    box-shadow:0 0 15px var(--primary);
+}
+
+.code-box{
+    background:#0b1220;
+    margin-top:20px;
+    padding:20px;
+    border-radius:10px;
+    font-family:Consolas,monospace;
+    color:var(--primary);
+}
+
+.home-img{
+    width:400px;
+    height:500px;
+    border-radius:100%;
+    border:4px solid var(--primary);
+}
+
+/* ABOUT */
+#about{background:#0a0a0a}
+.about-container{
+    display:flex;
+    gap:40px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+/* 🔥 HOVER GLOW + SLIDE ANIMATION ADDED */
+.about-img{
+    width:260px;
+    max-width:100%;
+    border-radius:10px;
+    transition:0.4s ease;
+    animation:slideLeft 1s ease forwards;
+}
+
+.about-img:hover{
+    box-shadow:
+        0 0 15px var(--primary),
+        0 0 35px rgba(0,229,255,0.6);
+    transform:scale(1.05);
+}
+
+.about-text{
+    animation:slideRight 1s ease forwards;
+}
+
+.about-text p{
+    color:var(--gray);
+    margin-bottom:15px;
+}
+
+/* SLIDE ANIMATIONS */
+@keyframes slideLeft{
+    from{
+        opacity:0;
+        transform:translateX(-60px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes slideRight{
+    from{
+        opacity:0;
+        transform:translateX(60px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+/* SKILLS & COURSES */
+.skills-container,.courses-container{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.skill-box,.course-box{
+    background:var(--card);
+    padding:20px;
+    border-radius:10px;
+    border:1px solid #222;
+    min-width:220px;
+    text-align:center;
+}
+
+.skill-box:hover,.course-box:hover{
+    border-color:var(--primary);
+    transform:translateY(-5px);
+}
+
+.price{
+    color:var(--primary);
+    font-weight:bold;
+}
+
+/* BOOKING */
+.booking-card{
+    background:var(--card);
+    padding:40px;
+    border-radius:15px;
+    border:1px solid #333;
+    max-width:650px;
+    text-align:center;
+}
+.booking-card p{color:var(--gray);margin-bottom:20px}
+
+/* CONTACT */
+#contact{text-align:center}
+
+@media(max-width:768px){
+    #home{flex-direction:column-reverse;text-align:center}
+    .nav-links{display:none}
+    .home-img{width:220px;height:220px}
+    .about-img{width:200px;margin:auto;display:block}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">ISHAN <span>ROY</span></div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <div>
+        <h1 class="neon">ISHAN ROY</h1>
+        <p class="neon">Student & Ethical Hacker</p>
+
+        <div class="code-box">
+<pre>// Introduction
+Name: ISHAN ROY🎯
+Skills: Cybersecurity,hacking, Video Editing👑🥇</pre>
+        </div>
+
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+
+    <img src="me3.jpeg" class="home-img">
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<div class="about-container">
+    <div>
+        <img src="me4.jpeg" class="about-img">
+    </div>
+    <div class="about-text">
+        <P>☠☠I began my tech journey driven by a deep curiosity about how computers, networks, and security systems actually work☠☠.</P>
+  <P>Along the way, I developed a strong foundation in coding, logical thinking, and problem-solving, while also learning the fundamentals of cybersecurity.</P>      
+    <P>My early interest in ethical hacking played an important role in shaping my mindset—it taught me how systems can be protected, not just broken. That curiosity continues to influence my passion for technology today💀.</P>    
+</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2 class="section-title">My Skills🎢🥇</h2>
+<div class="skills-container">
+    <div class="skill-box">HTML & CSS</div>
+    <div class="skill-box">Java FletcherScript</div>
+    <div class="skill-box">C & C++</div>
+    <div class="skill-box">Cybersecurity</div>
+    <div class="skill-box">Video Editing</div>
+</div>
+</section>
+
+<!-- COURSES -->
+<section id="courses">
+<h2 class="section-title">Courses (₹500 Each)</h2>
+<div class="courses-container">
+
+<div class="course-box">
+Learn hacking🧠🦾<br>
+<span class="price">₹1000</span><br><br>
+<a href="https://www.instagram.com/_roy_here___?igsh=YW4zeHYxdDUxbDdi" class="btn" target="_blank">Enroll Now</a>
+</div>
+
+<div class="course-box">
+Ethical Hacking🕸🦠<br>
+<span class="price">₹500</span><br><br>
+<a href="https://www.instagram.com/_roy_here___?igsh=YW4zeHYxdDUxbDdi" class="btn" target="_blank">Enroll Now</a>
+</div>
+
+<div class="course-box">
+Website making😎💀 <br>
+<span class="price">₹500</span><br><br>
+<a href="https://www.instagram.com/_roy_here___?igsh=YW4zeHYxdDUxbDdi" class="btn" target="_blank">Enroll Now</a>
+</div>
+
+<div class="course-box">
+Professional Video Editing✨🎇<br>
+<span class="price">₹500</span><br><br>
+<a href="https://www.instagram.com/_roy_here___?igsh=YW4zeHYxdDUxbDdi" class="btn" target="_blank">Enroll Now</a>
+</div>
+
+<div class="course-box">
+INSTAGRAM HACKING🎯 <br>
+<span class="price">₹500</span><br><br>
+<a href="https://www.instagram.com/_roy_here___?igsh=YW4zeHYxdDUxbDdi" class="btn" target="_blank">Enroll Now</a>
+</div>
+</div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+<h2 class="section-title">BOOKING AVAILABLE JUST DM ME🔐⚔</h2>
+<div class="booking-card">
+<p>I can edit video Professionally , hacking ,instagram hacking , all types of hacking learning .</p>
+
+<a href="https://www.instagram.com/_roy_here___?igsh=YW4zeHYxdDUxbDdi" class="btn" target="_blank">Book on Instagram </a>
+<br><br>
+<a href="mailto:ishanroy2909@gmail.com?subject=Video%20Editing%20Booking" class="btn">Book via Email</a>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h1 class="section-title">Get In Touch🎯</h1>
+<p>📧 ishanroy2909@gmail.com</p>
+<p>📸 <a href="https://www.instagram.com/_roy_here___/" target="_blank">@_roy_here___</a></p>
+</section>
+
+</body>
+</html>
